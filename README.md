@@ -22,13 +22,6 @@ Dataset
 
 Dataset Link: delhivery_data.csv
 
-Steps to download the dataset:
-
-Open the dataset link, which will launch a new browser window displaying the raw data.
-In the newly opened window, right-click on any empty space without selecting any text, then choose "Save As."
-A window will appear, prompting you to select the destination folder where you want to save the dataset.
-Choose the desired location, provide a suitable name for the dataset, and ensure to include the ".csv" extension. Finally, click on the "Save" button.
-
 Column Profiling:
 
 data - tells whether the data is testing or training data
