@@ -59,13 +59,6 @@ Handling categorical values
 Missing values - Outlier treatment / Types of outliers
 
 
-How to begin:
-
-Since delivery details of one package are divided into several rows (think of it as connecting flights to reach a particular destination). Now think about how we should treat their fields if we combine these rows? What aggregation would make sense if we merge. What would happen to the numeric fields if we merge the rows?
-
-Hint: You can use inbuilt functions like groupby and aggregations like sum(), cumsum() to merge some rows based on their 1. Trip_uuid, Source ID and Destination ID 2. Further aggregate on the basis of just Trip_uuid. You can also keep the first and last values for some numeric/categorical fields if aggregating them won’t make sense.
-
-
 Basic data cleaning and exploration:
 Handle missing values in the data.
 Analyze the structure of the data.
